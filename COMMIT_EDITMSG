@@ -1,0 +1,15 @@
+Initial GTCF-Onc computational verification pipeline
+
+- geometry.py / topology.py: G and T functor implementations (Kabsch RMSD,
+  radius of gyration, diameter, Vietoris-Rips persistence diagrams,
+  bottleneck distance)
+- verify_theorem1.py / verify_theorem2.py: Section 7 verification scripts
+  for the KRAS (Structural Blindness) and G-quadruplex (Topological
+  Sensitivity) witness pairs, with honest fallback reporting when full
+  RCSB data is not retrievable in-session
+- fetch_structures.py: RCSB download script (network-blocked in the
+  sandbox that built this repo; run with normal internet access)
+- tests/test_pipeline.py: 7 passing unit tests against synthetic ground truth
+- data/4OBE/4OBE_partial.pdb: real, partial RCSB fragment retrieved via
+  web fetch (chain A residues 1-32, full sequence/secondary structure)
+- README.md, RESULTS.md: full transparency on what is real vs pending
